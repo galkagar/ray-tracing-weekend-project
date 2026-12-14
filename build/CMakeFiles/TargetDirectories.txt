@@ -1,3 +1,0 @@
-/Users/xxgalthecoolxx/Desktop/C++personal/ray_tracing/build/CMakeFiles/ray_tracying.dir
-/Users/xxgalthecoolxx/Desktop/C++personal/ray_tracing/build/CMakeFiles/edit_cache.dir
-/Users/xxgalthecoolxx/Desktop/C++personal/ray_tracing/build/CMakeFiles/rebuild_cache.dir

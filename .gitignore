@@ -45,3 +45,9 @@ cmake-build-debug/
 *.o
 .DS_Store
 main
+# Build output
+build/
+cmake-build-*/
+/main
+/ray_tracying
+*.ppm
